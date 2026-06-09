@@ -45,57 +45,56 @@ Built with a robust **React Native CLI** frontend, an event-driven **Node.js + E
 ## ✨ Key Features
 
 ### 🔐 Secure Authentication
-- Email + password registration with progressive multi-step onboarding
-- Dual **JWT (Access + Refresh Token)** session management
-- Persistent secure login using **AsyncStorage** — stay logged in across app launches
 
-### 👨‍👩‍👧‍👦 Multi-Profile System
-- Create and switch between up to **5 independent sub-profiles** under one account
-- Each profile has its own avatar, maturity restriction settings, watchlist, and viewing history
-- Complete data isolation between profiles — private and secure
+* JWT-based login and registration
+* Secure user sessions with AsyncStorage
 
-### ▶️ Smart "Continue Watching"
-- Stateful playback engine that **saves the exact timestamp** where you paused
-- Resume any time — never lose your place again
-- Background sync with the cloud database to keep progress always up-to-date
+### 👨‍👩‍👧‍👦 Multi-Profile Support
 
-### 🔍 Fast Content Discovery
-- Low-latency **full-text search** across the entire movie catalog
-- Filter by genre, rating, release year, cast, and more
-- Dynamic home feed with horizontal carousels, trending rows, and genre grids
+* Create up to 5 user profiles
+* Individual watchlists and viewing history
 
-### 📋 Personal Watchlists
-- Add movies to your private watchlist directly from any screen
-- Watchlists are profile-specific — each member of the family keeps their own list
-- Manage and edit watchlists from the central dashboard
+### ▶️ Continue Watching
 
-### 🎥 One-Click Streaming
-- Tap a movie → video starts instantly with hardware-accelerated native rendering
-- Choose resolution, load subtitles, and set maturity filters via a quick sliding menu
-- Built with **react-native-video** for smooth, lag-free playback
+* Resume content from the last watched position
+* Automatic progress tracking
 
-### 🌙 Immersive Dark UI
-- High-contrast, dark-themed interface optimized for low-light viewing
-- Responsive layouts built for all Android screen sizes and resolutions
-- Minimal taps, gesture-friendly navigation, zero visual clutter
+### 🔍 Smart Discovery
+
+* Fast movie search
+* Browse by genres and trending content
+
+### 📋 Watchlist Management
+
+* Save movies for later
+* Manage favorites easily
+
+### 🎥 Smooth Streaming
+
+* High-performance video playback
+* Subtitle and quality selection support
+
+### 🌙 Modern User Interface
+
+* Clean dark-themed design
+* Responsive and intuitive navigation
 
 ---
 
 ## 📱 App Screens
 
-| Screen | Description | Key Functionality |
-|:---|:---|:---|
-| 🚀 **Splash Screen** | Branded launch screen that appears when the app first opens | Animated logo reveal with dark cinematic background poster collage |
-| 🎉 **Onboarding (x2)** | Progressive multi-step setup for genre and language preferences | Collects user interests to personalize the home feed from first launch |
-| 🔑 **Login / Register** | Secure JWT-based authentication with email and password | Formik-validated inputs with dual JWT access and refresh token session |
-| 🏠 **Home Screen** | Trending carousels, personalized recommended rows, and featured titles | Horizontal scroll carousels, hero banner, and dynamic genre-based content rows |
-| 🗂️ **Categories Screen** | Browse all content by genre, mood, or content type | Multi-column grid layout with fast filter and full-text search pipeline |
-| 🔥 **New & Hot Screen** | Latest releases, upcoming titles, and fresh additions | Chronologically sorted new arrivals with release date and rating badges |
-| 👤 **Account Screen** | Multi-profile switcher and full account management | Create, edit, and switch up to 5 isolated sub-profiles under one account |
-| ⚙️ **Settings Screen** | App preferences, maturity controls, and notification settings | Toggle dark mode, manage parental restrictions, and configure push alerts |
-| 🚪 **Logout Screen** | Secure session termination and profile exit | Clears JWT tokens, resets AsyncStorage session, and returns to login |
+| Screen              | Purpose                             |
+| ------------------- | ----------------------------------- |
+| 🚀 Splash Screen    | App launch screen                   |
+| 🎉 Onboarding       | User preference setup               |
+| 🔑 Login / Register | User authentication                 |
+| 🏠 Home Screen      | Browse featured and trending movies |
+| 🗂️ Categories      | Explore content by genre            |
+| 🔥 New & Hot        | View latest releases                |
+| 👤 Account          | Manage profiles and account         |
+| ⚙️ Settings         | Configure app preferences           |
+| 🚪 Logout           | Secure sign out                     |
 
----
 
 ## 🛠️ Tech Stack
 
