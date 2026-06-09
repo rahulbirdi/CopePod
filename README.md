@@ -8,7 +8,7 @@
 
 # 🎬 CopePod
 
-### A High-Performance Cross-Platform Movie Streaming Mobile Application
+### A High-Performance Android Movie Streaming Mobile Application
 
 *Fast. Secure. Immersive. Built for the modern viewer.*
 
@@ -38,7 +38,7 @@
 
 Traditional streaming apps suffer from sluggish rendering due to web-view abstractions, frequent buffering, unencrypted credential handling, and zero multi-profile flexibility. CopePod was built to solve exactly these problems.
 
-Built with a robust **React Native CLI** frontend, an event-driven **Node.js + Express** backend, and a cloud-hosted database, CopePod delivers a truly native, buffer-free, and secure streaming experience from a single codebase.
+Built with a robust **React Native CLI** frontend, an event-driven **Node.js + Express** backend, and a cloud-hosted database, CopePod delivers a truly native, buffer-free, and secure streaming experience.
 
 ---
 
@@ -56,7 +56,7 @@ Built with a robust **React Native CLI** frontend, an event-driven **Node.js + E
 
 ### ▶️ Smart "Continue Watching"
 - Stateful playback engine that **saves the exact timestamp** where you paused
-- Resume from any device, any time — never lose your place again
+- Resume any time — never lose your place again
 - Background sync with the cloud database to keep progress always up-to-date
 
 ### 🔍 Fast Content Discovery
@@ -101,7 +101,7 @@ Built with a robust **React Native CLI** frontend, an event-driven **Node.js + E
 
 | Layer | Technology | Purpose |
 |:---|:---|:---|
-| **Frontend** | React Native CLI | Cross-platform Android & iOS app from single codebase |
+| **Frontend** | React Native CLI | Android app development |
 | **Language** | JavaScript (ES6+) | Core application logic, UI rendering, and API handling |
 | **Navigation** | React Navigation | Stack, Tab, and Drawer screen flow management |
 | **State Management** | Redux Toolkit (RTK) | Centralized global state for auth, profiles, and content |
@@ -163,8 +163,6 @@ yarn start
 
 Let Metro Bundler run in its own terminal. Open a new terminal from the root of your project and run:
 
-#### For Android
-
 ```bash
 # using npm
 npm run android
@@ -173,23 +171,12 @@ npm run android
 yarn android
 ```
 
-#### For iOS
-
-```bash
-# using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
-```
-
-If everything is set up correctly, you should see CopePod running in your **Android Emulator** or **iOS Simulator** shortly. You can also run it directly from within Android Studio or Xcode.
+If everything is set up correctly, you should see CopePod running in your **Android Emulator** shortly. You can also run it directly from within Android Studio.
 
 ### Step 3: Modifying the App
 
 1. Open `App.tsx` in your text editor and edit some lines.
-2. **Android**: Press <kbd>R</kbd> twice or select **"Reload"** from the **Developer Menu** (<kbd>Ctrl</kbd> + <kbd>M</kbd> on Windows/Linux, <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> on macOS).
-3. **iOS**: Hit <kbd>Cmd ⌘</kbd> + <kbd>R</kbd> in your iOS Simulator to reload.
+2. Press <kbd>R</kbd> twice or select **"Reload"** from the **Developer Menu** (<kbd>Ctrl</kbd> + <kbd>M</kbd> on Windows/Linux, <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> on macOS) to reload.
 
 ### Troubleshooting
 
@@ -210,7 +197,6 @@ If you can't get this to work, see the [Troubleshooting](https://reactnative.dev
 ```
 CopePod/
 ├── android/              # Native Android project files
-├── ios/                  # Native iOS project files
 ├── screenshots/          # App showcase images
 │   └── splash_screen.png
 ├── src/
@@ -224,8 +210,6 @@ CopePod/
 ├── App.js                # Root component
 └── package.json
 ```
-
----
 
 ## 🔮 Future Scope
 
